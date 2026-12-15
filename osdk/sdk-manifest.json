@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-012-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic0121",
+  "ontologySha256": "be777499c3dcdefad5ff26baa891879e138c2ec840bbe10fbf31c23f061d8cd0",
+  "ontologyMetadataSha256": "b6176c1d0f55dfff1753274d5144d0d305c33e9ac69b90b04a9589cd124ab54f",
+  "sdkTreeSha256": "fde13866aeff319bfa17cb867fc8cbec8ddc16061ec5a2f1ba033c5cca55b07f",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "98e80c35a602fae82a5ff95a28126018dc3fa2e07cb07cccb9e23820b576d2d2"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "a4472a45e72bef6d977c276f48d16896fcd253b75a8df7bf41f0b58ecbb6ff67"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "5dfd26ef2bda2d33a1fba8adf13d3481c47a38f1a76bb92679db4d1a6639cad3"
+    },
+    {
+      "path": "sdk/ontology/actions/appendAuditLedgerEntry.ts",
+      "sha256": "5e9a3b12aeeadd508e26135fb2afdd6545d06236e06a3059908b3d901eb7953c"
+    },
+    {
+      "path": "sdk/ontology/actions/approveGovernorDecision.ts",
+      "sha256": "bc3e9dff00362e9403e34696d907e35236330469ecc74126382d8ad76452cb0d"
+    },
+    {
+      "path": "sdk/ontology/actions/initiateSupplyProcurement.ts",
+      "sha256": "190c3ea8ef7eebc8733eaf0b0d07846cbccdc43ada15ca929984385cbc64c784"
+    },
+    {
+      "path": "sdk/ontology/actions/registerVineyardBlock.ts",
+      "sha256": "647d21d31b7f42baf47cd67f92fea010e4b670ec8e8f94ebf292b9a0d77ff3b3"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleFieldOperation.ts",
+      "sha256": "34664285d523921af1d98c54e0b13cc706f6b1049e3c1cfc6c573b4d76c2229e"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "4a50ddc5a81040d71692bec26cb851d19db146cd5c2fcdb36e9f2519c89461c4"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "4618ae642d55064e92a4607478526f312eee11a3e2af8fa087656e23fb44966c"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "7d243ca1a6be5c75ac28f24866df6ac8083bc9c42787b01a1e8d791a8a7dac5c"
+    },
+    {
+      "path": "sdk/ontology/objects/FieldOperation.ts",
+      "sha256": "3c48360957f484d8b079d7beb3b53fb63dd4ce87740092e4cef9d1948acc3ad3"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorDecision.ts",
+      "sha256": "20efb71ceb14705788c2819a654301be9a419855d76cf63cb88476d42a81c49b"
+    },
+    {
+      "path": "sdk/ontology/objects/SupplyProcurement.ts",
+      "sha256": "fb8ce470670602849207447367fe09176df1d37135d4d2da7db0b9d8609a7f1a"
+    },
+    {
+      "path": "sdk/ontology/objects/VineyardBlock.ts",
+      "sha256": "ef66ffee2a85dc8784474725420d5579e19f9737b38b278e5a691fa616a421fc"
+    },
+    {
+      "path": "sdk/ontology/objects/VineyardOperator.ts",
+      "sha256": "2009524716490366cf2ae852c5965c7c21372b249791526ebcfe567e2c92ce80"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
