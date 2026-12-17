@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { FieldOperation } from './FieldOperation.js';
+import type { Isic0121SchemeEntry } from './Isic0121SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,39 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace VineyardBlock {
+export namespace Isic0121Receipt {
   export type PropertyKeys =
-    | 'areaHectares'
-    | 'blockCode'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'grapeVariety'
-    | 'isActive'
-    | 'lastHarvestDate'
-    | 'soilType'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly operations: FieldOperation.ObjectSet;
+    readonly schemeEntry: $SingleLinkAccessor<Isic0121SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'AreaHectares'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly areaHectares: $PropType['double'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'BlockCode'
-     */
-    readonly blockCode: $PropType['string'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -63,12 +58,6 @@ export namespace VineyardBlock {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -81,27 +70,39 @@ export namespace VineyardBlock {
     /**
      *   property status: active
      *
-     *   display name: 'GrapeVariety'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly grapeVariety: $PropType['string'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'IsActive'
+     *   display name: 'ReceiptId'
      */
-    readonly isActive: $PropType['boolean'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'LastHarvestDate'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly lastHarvestDate: $PropType['timestamp'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'SoilType'
+     *   display name: 'RootCid'
      */
-    readonly soilType: $PropType['string'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -114,38 +115,44 @@ export namespace VineyardBlock {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<VineyardBlock, VineyardBlock.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic0121Receipt, Isic0121Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof VineyardBlock.Props = keyof VineyardBlock.Props,
-  > = $Osdk.Instance<VineyardBlock, OPTIONS, K>;
+    K extends keyof Isic0121Receipt.Props = keyof Isic0121Receipt.Props,
+  > = $Osdk.Instance<Isic0121Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof VineyardBlock.Props = keyof VineyardBlock.Props,
+    K extends keyof Isic0121Receipt.Props = keyof Isic0121Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface VineyardBlock extends $ObjectTypeDefinition {
+export interface Isic0121Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'VineyardBlock';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic0121Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: VineyardBlock.ObjectSet;
-    props: VineyardBlock.Props;
-    linksType: VineyardBlock.Links;
-    strictProps: VineyardBlock.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'VineyardBlock';
-    description: 'A physical grape-growing block or parcel within the vineyard estate, tracked with soil, variety, and yield metadata.';
-    displayName: 'Vineyard Block';
+    objectSet: Isic0121Receipt.ObjectSet;
+    props: Isic0121Receipt.Props;
+    linksType: Isic0121Receipt.Links;
+    strictProps: Isic0121Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isic0121Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISIC-0121.';
+    displayName: 'ISIC-0121 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -153,30 +160,24 @@ export interface VineyardBlock extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      operations: $ObjectMetadata.Link<FieldOperation, true>;
+      schemeEntry: $ObjectMetadata.Link<Isic0121SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'AreaHectares'
+       *   display name: 'CanonicalTargetId'
        */
-      areaHectares: $PropertyDef<'double', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'BlockCode'
-       */
-      blockCode: $PropertyDef<'string', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -192,12 +193,6 @@ export interface VineyardBlock extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -210,27 +205,39 @@ export interface VineyardBlock extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'GrapeVariety'
+       *   display name: 'OntologyVerificationState'
        */
-      grapeVariety: $PropertyDef<'string', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'IsActive'
+       *   display name: 'ReceiptId'
        */
-      isActive: $PropertyDef<'boolean', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'LastHarvestDate'
+       *   display name: 'RepositoryAnchorId'
        */
-      lastHarvestDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'SoilType'
+       *   display name: 'RootCid'
        */
-      soilType: $PropertyDef<'string', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -243,22 +250,28 @@ export interface VineyardBlock extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.VineyardBlock';
+    rid: 'ri.Isic0121Receipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const VineyardBlock = {
+export const Isic0121Receipt = {
   type: 'object',
-  apiName: 'VineyardBlock',
+  apiName: 'Isic0121Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.VineyardBlock',
+    rid: 'ri.Isic0121Receipt',
   },
-} satisfies VineyardBlock & { internalDoNotUseMetadata: { rid: string } } as VineyardBlock;
+} satisfies Isic0121Receipt & { internalDoNotUseMetadata: { rid: string } } as Isic0121Receipt;
