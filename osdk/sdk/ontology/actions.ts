@@ -1,5 +1,3 @@
-export { appendAuditLedgerEntry } from './actions/appendAuditLedgerEntry.js';
-export { approveGovernorDecision } from './actions/approveGovernorDecision.js';
-export { initiateSupplyProcurement } from './actions/initiateSupplyProcurement.js';
-export { registerVineyardBlock } from './actions/registerVineyardBlock.js';
-export { scheduleFieldOperation } from './actions/scheduleFieldOperation.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';
